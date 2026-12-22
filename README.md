@@ -5,8 +5,8 @@
 <br>
 <p align="center">From a friends-only hangout to a huge public community, Dywex covers the jobs that usually need a whole stack of bots. Invite it once, set it up your way and run everything from one fast, reliable place.</p>
 <br>
-<p align="center"><a href="https://discord.com/oauth2/authorize?client_id=YOUR_BOT_ID&amp;permissions=8&amp;scope=bot%20applications.commands"><img src="https://img.shields.io/badge/ADD%20TO%20SERVER-5865f2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="ADD TO SERVER"></a></p>
-<p align="center"><a href="https://discord.gg/YOUR_INVITE"><img src="https://img.shields.io/badge/SUPPORT%20SERVER-2a2a2e?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SUPPORT SERVER"></a></p>
+<p align="center"><a href="https://discord.com/oauth2/authorize?client_id=1584651215977979986&amp;permissions=8&amp;scope=bot%20applications.commands"><img src="https://img.shields.io/badge/ADD%20TO%20SERVER-5865f2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="ADD TO SERVER"></a></p>
+<p align="center"><a href="https://dsc.gg/dywex"><img src="https://img.shields.io/badge/SUPPORT%20SERVER-2a2a2e?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SUPPORT SERVER"></a></p>
 <br>
 <hr>
 <br>
@@ -89,4 +89,4 @@
 <br>
 <p align="center">Autoresponders, auto-reactions, autoposted images, a custom bot profile per server, nameplates, Last.fm and plenty of utility commands. Dywex is actively maintained and keeps getting new features.</p>
 <br>
-<p align="center"><a href="https://discord.com/oauth2/authorize?client_id=YOUR_BOT_ID&amp;permissions=8&amp;scope=bot%20applications.commands"><img src="https://img.shields.io/badge/UPGRADE%20YOUR%20SERVER%20TODAY-5865f2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="UPGRADE YOUR SERVER TODAY"></a></p>
+<p align="center"><a href="https://discord.com/oauth2/authorize?client_id=1584651215977979986&amp;permissions=8&amp;scope=bot%20applications.commands"><img src="https://img.shields.io/badge/UPGRADE%20YOUR%20SERVER%20TODAY-5865f2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="UPGRADE YOUR SERVER TODAY"></a></p>
